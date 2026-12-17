@@ -3,7 +3,7 @@ schema_version: 1
 
 context:
   name: import-linter
-  version: "2.17"
+  version: "2.18"
 
 package:
   name: ${{ name|lower }}
@@ -11,10 +11,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/i/import-linter/import_linter-${{ version }}.tar.gz
-  sha256: 74a4640c96b71965624d296508c3274655d3e4c2593c27b8330dd0570ebd6886
+  sha256: 679dc9c428511edbca2bd6911534b3a855f55800a4ec5997bcd22e12e1e16399
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
   python:
